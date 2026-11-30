@@ -1,0 +1,29 @@
+{
+  "dataset_source": "Baseline Nigeria WASH Metrics (Preserved SDG 6 Preset)",
+  "sdg": "SDG 6: Clean Water and Sanitation",
+  "national_overview": {
+    "primary_metric_pct": 67,
+    "secondary_metric_pct": 46,
+    "gap_rate_pct": 31
+  },
+  "priority_states": [
+    {
+      "state": "Kano",
+      "coverage_pct": 62,
+      "secondary_pct": 48,
+      "top_gap": "Non-functional solar & handpump boreholes in peri-urban LGAs"
+    },
+    {
+      "state": "Lagos",
+      "coverage_pct": 78,
+      "secondary_pct": 54,
+      "top_gap": "Saline intrusion & blocked storm drainage"
+    },
+    {
+      "state": "FCT",
+      "coverage_pct": 74,
+      "secondary_pct": 51,
+      "top_gap": "Satellite town borehole maintenance & pipe bursts"
+    }
+  ]
+}

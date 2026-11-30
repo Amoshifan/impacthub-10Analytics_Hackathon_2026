@@ -1,0 +1,49 @@
+{
+  "dataset_source": "World Bank Global Findex Database (NGA) & UNIDO/World Bank Nigeria Waste Assessment",
+  "sdg": "Track 2 (Finance) × SDG 12: Inclusive Green Finance & Responsible Production",
+  "findex_metadata": {
+    "countrynewwb": "Nigeria",
+    "codewb": "NGA",
+    "regionwb24_hi": "Sub-Saharan Africa",
+    "incomegroupwb24": "Lower middle income",
+    "key_indicators": {
+      "account_t_d": "Formal or Mobile Money Account Ownership (% age 15+)",
+      "fiaccount_t_d": "Financial Institution Account Ownership (% age 15+)",
+      "fin17a_17a1_d": "Saved at a Financial Institution or Mobile Money (% age 15+)",
+      "fin17b": "Saved via Informal Community Savings Club / Adashe / Esusu (% age 15+)"
+    }
+  },
+  "national_overview": {
+    "primary_metric_pct": 12,
+    "secondary_metric_pct": 45.3,
+    "gap_rate_pct": 54.7,
+    "findex_account_t_d_pct": 45.3,
+    "findex_fiaccount_t_d_pct": 45.1,
+    "findex_fin17a_formal_save_pct": 18.2,
+    "findex_fin17b_informal_club_pct": 26.8,
+    "daily_solid_waste_tons": 87000
+  },
+  "priority_states": [
+    {
+      "state": "Kano",
+      "coverage_pct": 44,
+      "secondary_pct": 14,
+      "informal_savings_fin17b_pct": 31.5,
+      "top_gap": "High informal community thrift (Adashe / fin17b) & uncollected plastic waste (REMASAB corridors), yet low formal credit (fin17a) for local recyclers"
+    },
+    {
+      "state": "Lagos",
+      "coverage_pct": 63,
+      "secondary_pct": 18,
+      "informal_savings_fin17b_pct": 24.0,
+      "top_gap": "Higher formal account ownership (account_t_d), yet SME waste collectors lack verified environmental proof to unlock green equipment loans"
+    },
+    {
+      "state": "FCT",
+      "coverage_pct": 58,
+      "secondary_pct": 15,
+      "informal_savings_fin17b_pct": 25.2,
+      "top_gap": "Peri-urban satellite towns rely on informal savings clubs; verified SDG 12 action bridges them to formal green micro-grants"
+    }
+  ]
+}
