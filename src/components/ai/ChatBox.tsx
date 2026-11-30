@@ -77,7 +77,8 @@ export default function ChatBox() {
     <div className="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden flex flex-col h-135">
       {/* Language Selector Header */}
       <div className="bg-slate-900 text-white px-4 py-3 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2 text-xs font-bold">
+        <div className="flex items-center gap-2 text-xs font-bold">git commit -m "Deploy ImpactHub Track 2 Finance x SDG 12"
+
           <Globe className="w-4 h-4 text-sky-400" />
           <span>Choose Language:</span>
         </div>
